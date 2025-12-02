@@ -1,0 +1,21 @@
+=== SUPERMARKET RECEIPT ===
+Date: 2025-11-17 23:46:16
+----------------------------------------
+Milk 1L              $   2.50
+  1 x $2.50
+Bread Whole Wheat    $   3.25
+  1 x $3.25
+Eggs Large 12pk      $   4.75
+  1 x $4.75
+Apple Red Delicious  $   0.75
+  1 x $0.75
+Chicken Breast 1kg   $  12.99
+  1 x $12.99
+Peanut Butter        $  15.99
+  1 x $15.99
+----------------------------------------
+TOTAL: $                     40.23
+Payment: Credit Card
+========================================
+Thank you for shopping with us!
+

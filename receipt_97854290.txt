@@ -1,0 +1,13 @@
+=== SUPERMARKET RECEIPT ===
+Date: 2025-11-17 23:43:29
+----------------------------------------
+Bread Whole Wheat    $   3.25
+  1 x $3.25
+Coffee Ground 500g   $   8.99
+  1 x $8.99
+----------------------------------------
+TOTAL: $                     12.24
+Payment: Cash
+========================================
+Thank you for shopping with us!
+
